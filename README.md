@@ -1,4 +1,4 @@
-This repository consists of all the assignments we had in our Cognitive Computing Class 
+This repository consists of all the assignments we had in our Cognitive Computing Class - 
 Course Learning Outcomes (CLOs) / Course Outcomes (COs):
 After the completion of the course, the student will be able to:
 1. Understand various design principles of cognitive computing.
